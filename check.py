@@ -4,7 +4,9 @@ import os
 URL = "https://www.apple.com/jp/shop/refurbished/iphone"
 
 KEYWORDS = [
-    "iPhone"
+    "iPhone 16 Pro 128GB",
+    "iPhone 16 Pro 256GB",
+    "iPhone 16 Pro Max 256GB"
 ]
 
 WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK")
